@@ -170,6 +170,15 @@ def get_species():
     return CATALOG
 
 
+@app.get("/api/lifecycles")
+def get_lifecycles():
+    path = BASE / "data" / "species_lifecycles.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {}
+
+
+
 @app.post("/api/identify")
 async def identify(file: UploadFile = File(...)):
     img = await validated_image(file)

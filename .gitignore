@@ -5,3 +5,6 @@ storage/*
 !storage/.gitkeep
 .env
 app/static/avatars/*.png
+
+cloudflared.exe
+*.exe

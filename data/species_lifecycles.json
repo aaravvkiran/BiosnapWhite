@@ -1,0 +1,3273 @@
+{
+  "Lycorma delicatula": {
+    "scientific_name": "Lycorma delicatula",
+    "common_name": "Spotted lanternfly",
+    "type": "Insect",
+    "lifecycle_type": "Hemimetabolous (Gradual Metamorphosis, 1 Generation/Year)",
+    "overview": "Overwinters as seed-like egg clusters coated in gray waxy secretion, hatching in late spring into black-and-white spotted nymphs, turning red in early summer, and emerging as winged adults by July.",
+    "seasonal_schedule": {
+      "early_season": "May to June — 1st to 3rd instar black/white nymphs hatch and swarm tender stems.",
+      "peak_season": "July to October — Winged adults aggregate in large swarms, sap-feeding and excreting honeydew.",
+      "dormant_season": "November to April — Inactive egg masses persist through freezing winter temperatures.",
+      "timeline_summary": "Egg Masses: Oct–May | Early Nymphs: May–Jun | Late Nymphs: Jun–Jul | Adults: Jul–Dec"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Egg Mass (Overwintering)",
+        "months_label": "October – May",
+        "months_active": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "size": "1 to 1.5 inches long",
+        "badge_color": "#64748b",
+        "visual_appearance": "Fresh egg masses look like a smooth, grayish-brown mud smear or waxy plaster on tree bark. As winter progresses, the protective waxy coating dries out, cracks, and resembles parched dried clay. Older hatched masses reveal 30-50 uniform seed-like vertical egg columns.",
+        "key_features": [
+          "Smooth gray-brown waxy mud-like coating when fresh",
+          "Develops distinctive cracked, dried-clay texture in winter",
+          "Rows of 30-50 seed-like eggs beneath protective wax",
+          "Found on tree trunks, stones, vehicles, outdoor furniture, and fence posts"
+        ],
+        "habitat_location": "Smooth bark of Tree-of-heaven, maples, oaks, building walls, outdoor firewood, stone walls.",
+        "safe_management": "Scrape firmly with a credit card or putty knife into a sealed bag containing rubbing alcohol or hand sanitizer before May hatch.",
+        "image_url": "/static/stages/lycorma_delicatula_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Nymph (Instars 1 – 3)",
+        "months_label": "May – June",
+        "months_active": [
+          5,
+          6
+        ],
+        "size": "1/8 to 1/4 inch (3 – 6 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Wingless, intensely black body covered with bright white polka dots along the dorsal abdomen and thorax. Highly agile; hops several feet when disturbed. Possesses piercing-sucking mouthparts to pierce tender green shoots.",
+        "key_features": [
+          "Jet-black body adorned with striking white dots",
+          "Wingless, compact, and fast crawler with jumping hindlegs",
+          "Congregates in clusters on succulent new growth and grapevines",
+          "Feeds heavily on rose bushes, perennials, and tender young saplings"
+        ],
+        "habitat_location": "Underside of leaves, succulent stems of perennials, wild grapevines, Tree-of-heaven seedlings.",
+        "safe_management": "Photograph immediately, step on or vacuum nymphs, and wrap tree trunks with circle trunk traps (avoid sticky tape without wildlife guards).",
+        "image_url": "/static/stages/lycorma_delicatula_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Late Nymph (Instar 4)",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "1/2 inch (12 – 14 mm)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Dramatic color transformation: vivid scarlet-red body with distinctive black patches and prominent white spots. Thorax develops rounded reddish wing pads. Very conspicuous and active on tree trunks and woody vines.",
+        "key_features": [
+          "Brilliant bright red body with black patches and white dots",
+          "Prominent red-black wing pads expanding along thorax",
+          "Aggressive sap feeder producing noticeable sticky honeydew drops",
+          "Readily climbs larger woody trunks toward the tree canopy"
+        ],
+        "habitat_location": "Woody vines, upper branches of walnut, butternut, Tree-of-heaven, and cultivated grapevines.",
+        "safe_management": "Crush on contact. Document coordinates, photograph, and report to the MassNRC Massachusetts pest portal.",
+        "image_url": "/static/stages/lycorma_delicatula_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult (Winged)",
+        "months_label": "July – December",
+        "months_active": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "size": "1 inch long, 1.5 - 2 inch wingspan",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Forewings are pinkish-gray with distinct black spots and a fine black brick-like reticulated pattern at wing tips. When wings spread, striking bright red hindwings are exposed with black spots, a white band, and black tips. Abdomen is yellow with black horizontal cross-stripes.",
+        "key_features": [
+          "Pinkish-tan forewings with black dots; hidden vibrant red hindwings",
+          "Yellow abdomen with bold horizontal black bands",
+          "Swarming behavior on tree trunks and sunny exterior walls",
+          "Copious honeydew discharge promotes dense black sooty mold growth"
+        ],
+        "habitat_location": "Tree-of-heaven, silver/red maples, weeping willows, grapevines, apple orchards, siding.",
+        "safe_management": "Squish adults immediately. Report sightings to MassNRC. Check vehicles, wheel wells, and cargo before traveling outside the region.",
+        "image_url": "/static/stages/lycorma_delicatula_stage4.jpg"
+      }
+    ]
+  },
+  "Anoplophora glabripennis": {
+    "scientific_name": "Anoplophora glabripennis",
+    "common_name": "Asian longhorned beetle",
+    "type": "Insect",
+    "lifecycle_type": "Holometabolous (Complete Metamorphosis, 1-2 Year Cycle)",
+    "overview": "Females chew oval pits in hardwood bark to lay single eggs. Grubs tunnel deep into heartwood over winter, pupating in late spring before round pencil-sized adults bore out in summer.",
+    "seasonal_schedule": {
+      "early_season": "May to June — Larvae complete wood-boring and pupate inside tree cambium chambers.",
+      "peak_season": "July to October — Adults emerge, feed on leaf veins, mate, and chew bark oviposition pits.",
+      "dormant_season": "November to April — Larvae feed and overwinter insulated deep inside solid heartwood.",
+      "timeline_summary": "Eggs: Jul–Oct | Larvae (Wood-boring): All Year | Pupae: May–Jun | Adults: Jul–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Egg in Bark Pit",
+        "months_label": "July – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "5 to 7 mm (rice grain size)",
+        "badge_color": "#64748b",
+        "visual_appearance": "Creamy white, elongated cylindrical egg resembling a grain of white rice. Concealed inside a chew mark: females chew a distinctive 1/2-inch oval or round concave pit into tree bark, depositing one egg inside before sealing it with cement.",
+        "key_features": [
+          "Chewed oval/mandible pits (10-15 mm) in trunk and limb bark",
+          "Sap weeping or foaming profusely from bark oviposition wounds",
+          "Single white rice-like egg hidden underneath bark tissue",
+          "Abundant in upper canopy forks of maple, birch, and willow"
+        ],
+        "habitat_location": "Outer bark of healthy hard/soft maples, horse chestnut, birch, elm, willow, and ash.",
+        "safe_management": "Do not peel bark. Photograph the oval pit and weeping sap. Mark the tree location and report to USDA/DCR immediately.",
+        "image_url": "/static/stages/anoplophora_glabripennis_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Larva (Wood-Boring Grub)",
+        "months_label": "Year-round (Overwintering)",
+        "months_active": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "size": "Up to 2 inches (50 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Large, fleshy, off-white to cream-colored grub with a broad, amber-brown hardened head capsule and strong dark chewing mandibles. Legless and segmented; creates wide structural hollows as it eats through living wood.",
+        "key_features": [
+          "Cylindrical cream-colored legless grub with powerful brown mandibles",
+          "Accumulations of coarse wood shavings and frass pushed out of bark cracks",
+          "Wide winding internal galleries carved throughout heartwood",
+          "Severely structurally weakens heavy limbs, causing sudden branch failure"
+        ],
+        "habitat_location": "Sapwood and deep structural heartwood of living hardwood trunks and thick branches.",
+        "safe_management": "Look for piles of sawdust-like frass at the tree base or branch crotches. Contact municipal arborists.",
+        "image_url": "/static/stages/anoplophora_glabripennis_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Pupa (Pupal Chamber)",
+        "months_label": "May – July",
+        "months_active": [
+          5,
+          6,
+          7
+        ],
+        "size": "1 to 1.5 inches (30 mm)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Creamy-white to pale yellowish pupa resting in an excavated chamber near the bark surface. Shows folded antennae, legs, and developing dark compound eyes as adult metamorphosis nears completion.",
+        "key_features": [
+          "Pale white pupa with curved long antennae tucked along flanks",
+          "Chamber situated just beneath the inner bark layer",
+          "Transition takes 2 to 3 weeks in late spring warmth",
+          "Completely protected inside woody tissue"
+        ],
+        "habitat_location": "Just beneath bark surface in hardwood limbs.",
+        "safe_management": "Report dead limb drop with hollow interior chambers to forestry officials.",
+        "image_url": "/static/stages/anoplophora_glabripennis_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult (Longhorned Beetle)",
+        "months_label": "July – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "1 to 1.5 inches body (antennae up to 4 inches)",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Spectacular, shiny jet-black beetle with 20-30 irregular bright white enamel spots scattered across elytra (wing covers). Extremely long, segmented antennae with alternating black and electric blue-white bands (1.5x to 2x body length). Blue-tinged feet.",
+        "key_features": [
+          "Glossy jet-black body with scattered white spots",
+          "Long antennae with alternating black and bluish-white banded segments",
+          "Leaves perfectly round 3/8-inch exit holes (dime-sized pencil test) in bark",
+          "Slow, lumbering flight; feeds on leaf midribs and twigs"
+        ],
+        "habitat_location": "Trunks, main limbs, leaves of maples, birches, poplars, elms, willows, katsura.",
+        "safe_management": "Capture in a jar or freeze specimen. Immediately call the USDA APHIS national ALB hotline (1-866-702-9938) or report to MassNRC.",
+        "image_url": "/static/stages/anoplophora_glabripennis_stage4.jpg"
+      }
+    ]
+  },
+  "Agrilus planipennis": {
+    "scientific_name": "Agrilus planipennis",
+    "common_name": "Emerald ash borer",
+    "type": "Insect",
+    "lifecycle_type": "Holometabolous (Complete Metamorphosis, 1-Year Cycle)",
+    "overview": "Metallic green buprestid beetle. Tiny eggs laid in bark crevices hatch into flattened larvae that carve destructive S-shaped serpentine galleries through the phloem, starving ash trees within 2-4 years.",
+    "seasonal_schedule": {
+      "early_season": "May to June — Adults chew distinctive D-shaped exit holes through ash bark and emerge.",
+      "peak_season": "June to August — Adults feed on ash foliage, mate, and lay eggs in bark crevices.",
+      "dormant_season": "September to April — Larvae overwinter in S-shaped serpentine feeding galleries under bark.",
+      "timeline_summary": "Eggs: Jun–Aug | Larvae (S-Galleries): Aug–Apr | Pupae: Apr–May | Adults: May–Aug"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Egg in Bark Crevice",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "1 mm diameter",
+        "badge_color": "#64748b",
+        "visual_appearance": "Microscopic, rounded, flattened disc-like egg. Creamy white when freshly deposited, darkening to amber-reddish brown before hatching. Tucked deep into rough bark fissures or under bark scales.",
+        "key_features": [
+          "Tiny 1 mm flattened disk concealed in bark crevices",
+          "Color changes from cream to reddish-amber",
+          "Deposited singly or in small groups on sunny trunk sides",
+          "Hatches in 7 to 10 days"
+        ],
+        "habitat_location": "Ash tree bark furrows and under bark flakes on green, white, black, and pumpkin ash.",
+        "safe_management": "Inspect ash trees showing early canopy dieback or epicormic sprouting.",
+        "image_url": "/static/stages/agrilus_planipennis_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Larva (Serpentine Gallery Carver)",
+        "months_label": "August – April (Overwintering)",
+        "months_active": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "size": "1 to 1.25 inches (25 – 32 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Flattened, creamy-white ribbon-like grub with 10 distinct bell-shaped abdominal segments. The head is retracted into the enlarged prothorax. Features a pair of tiny brown pincher-like pincer spines at the tip of the abdomen.",
+        "key_features": [
+          "Segmented, flattened cream-colored body with bell-shaped segments",
+          "Chews winding, tightly packed S-shaped serpentine galleries packed with frass",
+          "Girdles vascular tissue, cutting off water and nutrient flow to canopy",
+          "Prompts heavy woodpecker 'blonding' (flecking off outer bark)"
+        ],
+        "habitat_location": "Inner cambium and phloem immediately beneath the bark of ash trees.",
+        "safe_management": "Do not transport firewood across county lines. High-value ash trees can be saved with certified trunk micro-injections (emamectin benzoate).",
+        "image_url": "/static/stages/agrilus_planipennis_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Pupa (Overwintering Chamber)",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "1/2 inch (12 mm)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Pale white pupa resting in a shallow J-shaped chamber in the outer sapwood or thick bark. As development proceeds, the distinctive brilliant emerald metallic sheen emerges through the pupal skin.",
+        "key_features": [
+          "C-shaped or J-shaped chamber carved 1/2 inch into wood",
+          "Metamorphoses into metallic adult form over 3-4 weeks",
+          "Requires accumulation of spring degree-days to emerge",
+          "Woodpecker feeding activity peaks heavily as birds extract pupae"
+        ],
+        "habitat_location": "Outer sapwood or thick corky bark of ash trees.",
+        "safe_management": "Look for jagged woodpecker feeding holes revealing exposed pale inner bark ('blonding').",
+        "image_url": "/static/stages/agrilus_planipennis_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult (Jewel Beetle)",
+        "months_label": "May – August",
+        "months_active": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "size": "1/3 to 1/2 inch long (8 – 14 mm)",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Slender, bullet-shaped jewel beetle with an iridescent, brilliant metallic emerald green body. When wings open, the dorsal surface of the abdomen reveals a stunning coppery-purple or magenta metallic color. Flat head with large black compound eyes.",
+        "key_features": [
+          "Elongated, bullet-shaped brilliant iridescent green body",
+          "Distinctive D-shaped exit hole (3 mm wide) chewed through bark upon exit",
+          "Feeds inconspicuously on ash leaf margins without killing foliage",
+          "Top-down canopy thinning and dieback visible in infested trees"
+        ],
+        "habitat_location": "Ash tree foliage in the sunny upper canopy; tree trunks during mating.",
+        "safe_management": "Check for characteristic D-shaped exit holes on trunks. Report findings to the Massachusetts DCR Forest Health Program.",
+        "image_url": "/static/stages/agrilus_planipennis_stage4.jpg"
+      }
+    ]
+  },
+  "Adelges tsugae": {
+    "scientific_name": "Adelges tsugae",
+    "common_name": "Hemlock woolly adelgid",
+    "type": "Insect",
+    "lifecycle_type": "Hemipteran Parthenogenetic Cycle (Two Generations/Year)",
+    "overview": "Tiny aphid-like invasive insect producing white, cottony, wool-like wax masses on the undersides of eastern hemlock twigs, sucking sap and injecting toxic saliva that causes needle drop and tree death in 4-10 years.",
+    "seasonal_schedule": {
+      "early_season": "March to May — Spring progrediens generation hatches; woolly masses swell with purple eggs.",
+      "peak_season": "October to April — Sistens generation feeds actively in cool autumn/winter, secreting dense wool.",
+      "dormant_season": "July to September — Nymphs undergo summer dormancy (aestivation) as tiny black specks.",
+      "timeline_summary": "Woolly Masses: Oct–Jun | Mobile Crawlers: May–Jun | Summer Dormant Specks: Jul–Sep | Active Feeding: Nov–Apr"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Woolly Ovisac & Eggs",
+        "months_label": "February – May",
+        "months_active": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "size": "2 to 3 mm cottony puffs",
+        "badge_color": "#64748b",
+        "visual_appearance": "Dense, fluffy, pure white waxy tufts resembling tiny cotton swab tips lined up along the underside of hemlock twigs at the base of needles. Inside each woolly puff are up to 300 microscopic amber-brown oval eggs.",
+        "key_features": [
+          "White cottony/woolly tufts firmly adhered to needle bases",
+          "Concentrated on the undersides of the newest terminal hemlock branches",
+          "Protects eggs from desiccation and severe winter weather",
+          "Abundant in spring as females prepare to hatch"
+        ],
+        "habitat_location": "Underside of eastern hemlock (Tsuga canadensis) branchlets at the needle bases.",
+        "safe_management": "Photograph branch undersides. Avoid disturbing branches in spring to avoid dispersing crawlers on clothing or birds.",
+        "image_url": "/static/stages/adelges_tsugae_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Crawler (Mobile Nymph)",
+        "months_label": "April – June",
+        "months_active": [
+          4,
+          5,
+          6
+        ],
+        "size": "0.3 mm (nearly microscopic)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Microscopic, amber to reddish-brown mobile nymph with six functional legs. Crawls actively along twigs to find an uncolonized needle base, inserts its long stylet bundle, and becomes permanently sessile.",
+        "key_features": [
+          "Sole mobile dispersal stage of the adelgid",
+          "Easily carried to new forests on wind currents, birds' feet, or hikers' gear",
+          "Searches for tender new twig growth at the base of needles",
+          "Settles permanently once mouthparts are anchored"
+        ],
+        "habitat_location": "Needle bases of newly expanding hemlock shoots.",
+        "safe_management": "Clean boots and gear after hiking through hemlock ravines during late spring crawler season.",
+        "image_url": "/static/stages/adelges_tsugae_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Aestivating Nymph (Summer Dormancy)",
+        "months_label": "July – September",
+        "months_active": [
+          7,
+          8,
+          9
+        ],
+        "size": "0.4 mm",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Tiny, flattened, black, oval shield-like speck adhered to the twig with a very thin, delicate ring of white wax around its margin. Completely inactive through summer heat.",
+        "key_features": [
+          "Looks like a tiny black crust or speck at needle base",
+          "Faint white halo of waxy crystalline secretions around perimeter",
+          "Dormant state called 'aestivation' to survive warm temperatures",
+          "Resumes feeding as soon as autumn temperatures cool down"
+        ],
+        "habitat_location": "Base of hemlock needles on shaded understory twigs.",
+        "safe_management": "Can be monitored during late summer tree surveys using a 10x hand lens.",
+        "image_url": "/static/stages/adelges_tsugae_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult Feeding Female (Winter Active)",
+        "months_label": "October – April",
+        "months_active": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "size": "1 mm insect inside 3 mm wool ball",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Wingless, oval, dark purple to blackish insect enveloped in a thick, expanding sphere of white waxy filaments. Feeds on xylem ray parenchyma cells throughout winter, causing needle discoloration, graying, and thinning of canopy.",
+        "key_features": [
+          "Feeds and grows during cold late-fall and winter months",
+          "Heavy infestations turn foliage from vibrant dark green to dull grayish-yellow",
+          "Causes premature needle drop and prevents new bud formation",
+          "All individuals are females reproducing without fertilization (parthenogenesis)"
+        ],
+        "habitat_location": "Terminal hemlock twigs, especially in moist stream valleys and lake shores.",
+        "safe_management": "Systemic horticultural oil or imidacloprid / dinotefuran basal drench administered by licensed arborists can protect valuable specimen hemlocks.",
+        "image_url": "/static/stages/adelges_tsugae_stage4.jpg"
+      }
+    ]
+  },
+  "Cydalima perspectalis": {
+    "scientific_name": "Cydalima perspectalis",
+    "common_name": "Box tree moth",
+    "type": "Insect",
+    "lifecycle_type": "Holometabolous (Complete Metamorphosis, 2-3 Generations/Year)",
+    "overview": "Invasive moth from East Asia that attacks boxwood (Buxus). Green-and-black striped caterpillars spin protective silk webbing, consume entire boxwood leaves, and strip bark, killing landscaped shrubs rapidly.",
+    "seasonal_schedule": {
+      "early_season": "May to June — Overwintered larvae emerge from silk cocoons and aggressively defoliate shrubs.",
+      "peak_season": "July to September — Adults fly at night; consecutive generations produce heavy silk webbing.",
+      "dormant_season": "October to April — Young larvae hibernate inside flat white silk webbing between two boxwood leaves.",
+      "timeline_summary": "Eggs: May–Aug | Caterpillars: May–Oct | Pupae: Jun–Sep | Adult Moths: Jun–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Egg Cluster",
+        "months_label": "May – August",
+        "months_active": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "size": "5 to 10 mm mass (1 mm per egg)",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overlapping clusters of 10 to 30 flat, translucent yellow to pale green eggs laid on the underside of boxwood leaves like miniature fish scales. Dark black spot appears inside each egg just before hatching.",
+        "key_features": [
+          "Translucent yellowish flat eggs laid in overlapping fish-scale clusters",
+          "Attached to the undersides of inner boxwood leaves",
+          "Black head of developing caterpillar visible through shell before hatch",
+          "Incubation takes only 3 to 5 days in summer"
+        ],
+        "habitat_location": "Undersides of boxwood (Buxus spp.) leaves inside dense shrub canopy.",
+        "safe_management": "Inspect inner foliage of boxwoods regularly. Prune out isolated leaves bearing egg patches.",
+        "image_url": "/static/stages/cydalima_perspectalis_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Caterpillar (Webbing Defoliator)",
+        "months_label": "May – October",
+        "months_active": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Up to 1.5 inches (40 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Vivid light green caterpillar with bold black longitudinal stripes bordered by thin white lines. The body features prominent raised black warts/tubercles bearing short white hairs. Shiny black head capsule.",
+        "key_features": [
+          "Lime-green body with bold black dorsal stripes and white margins",
+          "Shiny black head and black spots with white bristles",
+          "Spins thick, dense sheets of white silk webbing enclosing leaves and stems",
+          "Leaves behind green-black pellet frass and skeletonized straw-colored leaves"
+        ],
+        "habitat_location": "Interior and exterior canopy of boxwood bushes enveloped in white silk.",
+        "safe_management": "Handpick and drown caterpillars in soapy water. Bacillus thuringiensis (Bt) or spinosad sprays applied into the shrub interior are effective on young larvae.",
+        "image_url": "/static/stages/cydalima_perspectalis_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Pupa in Silk Cocoon",
+        "months_label": "June – September",
+        "months_active": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "size": "20 mm (3/4 inch)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Spindle-shaped pupa enclosed in a tough white silk cocoon woven between chewed boxwood leaves. Starts green with dark stripes mirroring the caterpillar, then darkens to reddish-brown before moth emergence.",
+        "key_features": [
+          "Concealed within silk webbing and dried boxwood leaf fragments",
+          "Color progresses from yellow-green to dark brown",
+          "Pupal stage lasts 10 to 14 days during summer",
+          "Abundant in shrubs that have undergone defoliation"
+        ],
+        "habitat_location": "Hidden inside dense silk webbing between intertwined boxwood leaves.",
+        "safe_management": "Prune out silk nests and bag clippings securely before adult moths emerge.",
+        "image_url": "/static/stages/cydalima_perspectalis_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult Moth",
+        "months_label": "June – October",
+        "months_active": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "1.5 to 1.75 inch wingspan (40 – 45 mm)",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Broad-winged moth typically featuring iridescent pearly-white wings surrounded by a thick, dark chocolate-brown border. A distinctive white comma-like crescent mark is located on the forewing cell. (A rare melanic form is solid purplish-brown with white crescent).",
+        "key_features": [
+          "Iridescent pearly-white wings bordered with rich dark brown edges",
+          "Characteristic white half-moon crescent spot on forewing",
+          "Strong nocturnal flier attracted to porch and landscape lights",
+          "Upright posture with wings held flat in a delta triangle"
+        ],
+        "habitat_location": "Resting on boxwoods, nearby landscape vegetation, and near outdoor night lights.",
+        "safe_management": "Report suspected box tree moths to the Massachusetts Department of Agricultural Resources (MDAR) pest reporting portal.",
+        "image_url": "/static/stages/cydalima_perspectalis_stage4.jpg"
+      }
+    ]
+  },
+  "Aproceros leucopoda": {
+    "scientific_name": "Aproceros leucopoda",
+    "common_name": "Elm zigzag sawfly",
+    "type": "Insect",
+    "lifecycle_type": "Hymenopteran Multivoltine Cycle (Up to 4 Generations/Year)",
+    "overview": "Invasive sawfly targeting elm trees. Larvae chew unique, unmistakable zigzag feeding channels into elm foliage before weaving loose net-like cocoons directly onto leaf undersides.",
+    "seasonal_schedule": {
+      "early_season": "May to June — 1st generation larvae hatch and begin chewing diagnostic zigzag patterns.",
+      "peak_season": "July to August — Multiple overlapping generations completely defoliate elm branches.",
+      "dormant_season": "October to April — Overwinters as prepupae inside dense solid cocoons in leaf litter or soil.",
+      "timeline_summary": "Eggs: May–Aug | Larvae (Zigzag tracks): May–Sep | Summer Net Cocoons: Jun–Aug | Overwintering Cocoons: Oct–Apr"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Egg in Leaf Margin",
+        "months_label": "May – August",
+        "months_active": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "size": "0.8 mm long",
+        "badge_color": "#64748b",
+        "visual_appearance": "Microscopic, greenish-blue oval egg inserted directly into tiny pockets sliced into the serrated leaf margin of elm leaves. A small brown scar forms on the leaf tooth where the egg was inserted.",
+        "key_features": [
+          "Embedded individually into the teeth of elm leaf margins",
+          "Slight swelling and brownish scar visible on leaf edge",
+          "Hatches in only 4 to 8 days",
+          "All females reproduce parthenogenetically (no males needed)"
+        ],
+        "habitat_location": "Serrated margins of American, Siberian, and English elm foliage.",
+        "safe_management": "Check for browning leaf margins on lower elm branches.",
+        "image_url": "/static/stages/aproceros_leucopoda_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Larva (Zigzag Feeder)",
+        "months_label": "May – September",
+        "months_active": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "size": "Up to 1/2 inch (10 – 12 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Bright lime-green, caterpillar-like larva with a pale green head and distinctive dark T-shaped or black lateral marks above each thoracic leg. Six pairs of abdominal prolegs. Chews a diagnostic sinusoidal zigzag path from leaf edge toward midrib.",
+        "key_features": [
+          "Creates unmistakably geometric, sinusoidal zigzag trenches in leaves",
+          "Green body blends seamlessly with elm leaf veins",
+          "Black patch on the thoracic legs (hence 'leucopoda' / dark marks)",
+          "Older larvae consume entire leaf except primary veins"
+        ],
+        "habitat_location": "Elm leaf surfaces, feeding along leaf blades between secondary veins.",
+        "safe_management": "Photograph the unmistakable zigzag pattern and submit to state forest health authorities.",
+        "image_url": "/static/stages/aproceros_leucopoda_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Summer Pupa (Net-like Cocoon)",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "6 to 8 mm",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Intricate, open-mesh, hammock-like cocoon resembling fine woven netting or lace. Spun directly onto the underside of elm leaves or adjacent twigs. The developing pupa is clearly visible through the open mesh.",
+        "key_features": [
+          "Loosely woven, net-like basket cocoon attached to leaf underside",
+          "Open mesh allows pupa inside to remain visible",
+          "Summer pupal stage lasts only 7 to 10 days",
+          "Overwintering generation spins a dense, solid cocoon that drops to soil"
+        ],
+        "habitat_location": "Underside of leaves, branch crotches, and trunk crevices of elms.",
+        "safe_management": "Prune infested twigs if detected on ornamental yard elms.",
+        "image_url": "/static/stages/aproceros_leucopoda_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Adult Sawfly",
+        "months_label": "May – September",
+        "months_active": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "size": "6 to 7 mm (1/4 inch)",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Small, stout-bodied wasp-like insect (non-stinging). Shiny black head and thorax with smoky translucent wings. Abdomen is yellowish-brown on the underside, and legs are pale whitish-yellow with dark tarsal markings.",
+        "key_features": [
+          "Small black and yellowish wasp-like body with smoky wings",
+          "Lacks a 'wasp waist'; broad connection between thorax and abdomen",
+          "Parthenogenetic: 100% females producing fertile unfertilized eggs",
+          "Flies swiftly between elm canopies to lay new eggs"
+        ],
+        "habitat_location": "Elm canopies, fluttering around outer foliage in sunlit areas.",
+        "safe_management": "Report new detections to DCR Forest Health to map the geographic spread of this emerging pest.",
+        "image_url": "/static/stages/aproceros_leucopoda_stage4.jpg"
+      }
+    ]
+  },
+  "Ailanthus altissima": {
+    "scientific_name": "Ailanthus altissima",
+    "common_name": "Tree-of-heaven",
+    "type": "Tree",
+    "lifecycle_type": "Deciduous Woody Perennial (Clonal Root Sprouting)",
+    "overview": "Rapidly growing invasive tree from Asia. Female trees produce up to 300,000 wind-dispersed winged seeds annually, while root systems send up vigorous clone suckers. Primary preferred host for the spotted lanternfly.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Bronze spring buds burst into large pinnately compound leaves.",
+      "peak_season": "June to August — Clusters of small yellowish flowers bloom, followed by massive twisting samaras.",
+      "dormant_season": "November to March — Stout twigs with heart-shaped leaf scars; persistent seed clusters rustle in wind.",
+      "timeline_summary": "Dormant Samaras: Nov–Mar | Spring Sprouting: Apr–May | Rapid Growth & Bloom: Jun–Jul | Winged Seeds: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Winged Samara / Seed",
+        "months_label": "August – March",
+        "months_active": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1.5 to 2 inches (35 – 50 mm)",
+        "badge_color": "#64748b",
+        "visual_appearance": "Flat, spirally twisted, papery propeller-like samara with a single seed centered in the wing. Clusters turn from yellowish-green to fiery pinkish-orange in late summer, drying to papery tan clusters that persist on female trees all winter.",
+        "key_features": [
+          "Spirally twisted papery wing spins like a propeller in wind",
+          "Color shifts from bright orange-coral to papery tan in winter",
+          "Hangs in massive dense clusters of hundreds of samaras",
+          "High germination rate in disturbed soils, roadsides, and sidewalks"
+        ],
+        "habitat_location": "Tips of female branches; dispersed hundreds of feet by winter wind.",
+        "safe_management": "Do not simply chop down mature female trees: roots will respond with dozens of root sprouts. Use systemic herbicide hack-and-squirt methods in late summer.",
+        "image_url": "/static/stages/ailanthus_altissima_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Emergence & Root Sucker",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 6-12 inches; suckers 3-6 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "New shoots emerge with a striking reddish-bronze tint. Shoots grow at astonishing speed (up to 3-6 feet in a single season from established roots). Crushed foliage gives off a strong, foul odor resembling burnt peanut butter or rotting cashew.",
+        "key_features": [
+          "Reddish-bronze new spring shoots with smooth velvety bark",
+          "Strong offensive smell of rancid peanut butter when foliage is bruised",
+          "Forms dense thickets sprouting aggressively from subterranean root runners",
+          "Extremely vigorous even in pavement cracks and poor gravel"
+        ],
+        "habitat_location": "Roadside edges, rail corridors, alleyways, disturbed forest edges.",
+        "safe_management": "Hand-pull very young seedlings including entire taproot when soil is moist. For root suckers, foliar herbicide is required to kill parent root system.",
+        "image_url": "/static/stages/ailanthus_altissima_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Foliage & Summer Bloom",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Leaves 1 to 4 feet long; trees 40-70 ft",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Huge pinnately compound leaves (1 to 4 feet long) composed of 11 to 41 leaflets. Each leaflet has 1 to 3 glandular teeth near the base with a swollen nectar gland on the underside. Large pyramidal clusters of tiny yellowish-green flowers.",
+        "key_features": [
+          "Enormous compound leaves up to 3-4 feet long with 11-41 leaflets",
+          "Distinctive glandular teeth/bumps at the base of each leaflet underside",
+          "Male flowers emit a pungent, unpleasant odor attracting flies and beetles",
+          "Bark is pale gray and smooth, resembling cantaloupe rind"
+        ],
+        "habitat_location": "Urban lots, highway embankments, forest gaps throughout Worcester county.",
+        "safe_management": "Check trunks and leaf petioles for spotted lanternfly nymphs and adults.",
+        "image_url": "/static/stages/ailanthus_altissima_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Mature Seed Production & Bark",
+        "months_label": "August – October",
+        "months_active": [
+          8,
+          9,
+          10
+        ],
+        "size": "Mature canopy up to 70-80 ft",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Heavy female trees are draped in vibrant clusters of thousands of reddish-pink samaras. Bark develops pale vertical fissures resembling the rind of a cantaloupe. Exudes allelopathic chemicals (ailanthone) into surrounding soil that poison native seedlings.",
+        "key_features": [
+          "Dense, colorful pinkish-orange seed panicles covering tree crown",
+          "Pale gray cantaloupe-rind textured bark with large heart-shaped leaf scars",
+          "Releases soil-borne biochemicals suppressing surrounding native plants",
+          "Primary preferred feeding host for breeding spotted lanternfly swarms"
+        ],
+        "habitat_location": "Sunny open areas, fence lines, edges of woodlands.",
+        "safe_management": "Apply basal bark or hack-and-squirt herbicide (triclopyr/glyphosate) between July and September when sap moves downward into roots.",
+        "image_url": "/static/stages/ailanthus_altissima_stage4.jpg"
+      }
+    ]
+  },
+  "Reynoutria japonica": {
+    "scientific_name": "Reynoutria japonica",
+    "common_name": "Japanese knotweed",
+    "type": "Plant",
+    "lifecycle_type": "Perennial Rhizomatous Herbaceous Shrub",
+    "overview": "Bamboo-like perennial capable of pushing through asphalt, concrete, and foundation walls. Extensive rhizomes spread up to 60 feet laterally and 10 feet deep, displacing native riparian vegetation.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Reddish, asparagus-like spears shoot out of ground at up to 4 inches per day.",
+      "peak_season": "June to August — Forms impenetrable 10-foot bamboo-like thickets; blooms in feathery white plumes.",
+      "dormant_season": "November to March — Stems die back to brittle reddish-brown hollow bamboo canes; rhizomes dormant.",
+      "timeline_summary": "Dormant Canes: Nov–Mar | Asparagus Shoots: Apr–May | Rapid Bamboo Canes: Jun–Jul | White Flowers: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Winter Canes & Rhizome",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dead canes 6 to 10 feet tall",
+        "badge_color": "#64748b",
+        "visual_appearance": "Dead aboveground stems turn into brittle, hollow, reddish-brown bamboo-like canes that persist through winter snow. Underground, an extensive network of tough, woody, orange-brown rhizomes (bright yellow when cut) remains fully alive.",
+        "key_features": [
+          "Hollow, brittle, woody reddish-brown canes standing all winter",
+          "Jointed bamboo-like rings (nodes) along the cane length",
+          "Massive rhizome network with bright orange-yellow core",
+          "Tiny rhizome fragments as small as 1/2 inch can regenerate a whole plant"
+        ],
+        "habitat_location": "Stream banks, wetland edges, roadsides, garden beds, vacant lots.",
+        "safe_management": "Do NOT dig, rototill, or chip knotweed: cutting spreads viable rhizome pieces into new areas.",
+        "image_url": "/static/stages/reynoutria_japonica_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Shoots (Asparagus Stage)",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "1 to 4 feet tall (grows 3-4 inches/day)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Fleshy, stout, pointed shoots bursting through soil resembling bright reddish-purple mottled asparagus spears. As they elongate, triangular or heart-shaped leaves unfurl with dark red veins.",
+        "key_features": [
+          "Thick reddish-purple mottled pointed shoots resembling asparagus",
+          "Explosive growth rate reaching several inches per day",
+          "Can pierce through asphalt driveways and foundation cracks",
+          "Leaves unfurl into broad spade/shield shapes with flattened bases"
+        ],
+        "habitat_location": "Emerging in dense colonies from prior year root crowns.",
+        "safe_management": "Spring cutting alone will not eradicate knotweed; repeated cutting depletes reserves but requires multi-year herbicide follow-up.",
+        "image_url": "/static/stages/reynoutria_japonica_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Rapid Bamboo-Like Vegetative Growth",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "6 to 12 feet tall",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Forms dense, impenetrable jungle thickets. Stems are smooth, green mottled with purple freckles, distinctly hollow like bamboo, with swollen nodes. Leaves are broadly ovate with a squared-off (truncate) flat base.",
+        "key_features": [
+          "Hollow, jointed green bamboo-like stems with reddish-purple speckles",
+          "Broad, leathery, dark green leaves with squared flat bases",
+          "Deep canopy shade completely suffocates all native wildflowers and grasses",
+          "Stems are brittle and snap cleanly at the jointed nodes"
+        ],
+        "habitat_location": "Riverbanks, Lake Quinsigamond shoreline, damp drainage ditches.",
+        "safe_management": "Photograph patch boundaries. Avoid mowing: flying stem fragments establish new colonies.",
+        "image_url": "/static/stages/reynoutria_japonica_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Feathery White Bloom & Seed",
+        "months_label": "August – October",
+        "months_active": [
+          8,
+          9,
+          10
+        ],
+        "size": "Plumes 4 to 6 inches long",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Branches produce profuse upright sprays of tiny, creamy-white to greenish flowers in lacy plumes from leaf axils. Flowers are highly attractive to bees, producing small, triangular, 3-winged glossy black seeds.",
+        "key_features": [
+          "Lacy, creamy-white feathery flower clusters standing above the foliage",
+          "Heavy nectar source attracting thousands of pollinating insects",
+          "Transfers energy back into root system as flowers fade in autumn",
+          "Frost in late October turns foliage brown and brittle"
+        ],
+        "habitat_location": "Top of dense knotweed thicket canopies.",
+        "safe_management": "Late summer / early fall (flowering stage) is the optimal window for professional systemic foliar or stem-injection herbicide, as sap flows downward into roots.",
+        "image_url": "/static/stages/reynoutria_japonica_stage4.jpg"
+      }
+    ]
+  },
+  "Lythrum salicaria": {
+    "scientific_name": "Lythrum salicaria",
+    "common_name": "Purple loosestrife",
+    "type": "Wetland plant",
+    "lifecycle_type": "Herbaceous Wetland Perennial (Prolific Seed & Rhizome)",
+    "overview": "Showy wetland perennial producing striking magenta spikes. A single mature plant produces over 2 million microscopic seeds annually, choking native cattails, sedges, and wetland wildlife habitat.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Square-stemmed shoots emerge from tough woody rootstocks in wetland mud.",
+      "peak_season": "July to September — Brilliant magenta-purple flower spikes dominate wetland skylines.",
+      "dormant_season": "November to March — Brown woody flower stalks remain standing; dormant root crown survives underwater.",
+      "timeline_summary": "Dead Stalks & Seeds: Nov–Mar | Square Shoots: Apr–May | Vegetative Growth: Jun–Jul | Magenta Spikes: Jul–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Winter Stalks & Seed Bank",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dead stalks 3 to 6 feet tall",
+        "badge_color": "#64748b",
+        "visual_appearance": "Stiff, woody, dark brown seed stalks persist through winter marshes. Dried capsules contain millions of dust-like seeds that float on water or stick to duck feathers and muddy boots. Woody rootstock remains dormant in saturated soil.",
+        "key_features": [
+          "Dark brown, rigid woody stems with persistent seed capsules",
+          "Microscopic sand-grain-sized seeds viable for up to 20 years in sediment",
+          "Extremely tough, fibrous woody crown resistant to ice and flood scour",
+          "Stands tall above snow in marshes and shoreline margins"
+        ],
+        "habitat_location": "Freshwater marshes, Lake Quinsigamond shallows, stream banks, retention ponds.",
+        "safe_management": "Avoid walking through dried stands in winter: seeds easily hitchhike in muddy boot treads.",
+        "image_url": "/static/stages/lythrum_salicaria_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Shoots",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Shoots 6 to 18 inches",
+        "badge_color": "#10b981",
+        "visual_appearance": "Multiple upright shoots emerge directly from the woody crown. Stems are distinctly four- to six-sided (angular/square). Opposite lance-shaped leaves emerge with smooth edges and heart-shaped clasping bases.",
+        "key_features": [
+          "Distinctly 4-sided to 6-sided square stems (roll between fingers)",
+          "Opposite or whorled lance-shaped leaves clasping the stem",
+          "Leaves and stems are downy or covered in fine soft hairs",
+          "Dense cluster of 30-50 stems rising from a single mature crown"
+        ],
+        "habitat_location": "Wet saturated mud along shorelines and drainage ditches.",
+        "safe_management": "Small young seedlings can be carefully hand-pulled including the entire rootstock before flowering, provided wetland regulations permit.",
+        "image_url": "/static/stages/lythrum_salicaria_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Vegetative Bush & Pre-bloom",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "3 to 6 feet tall (bushy clumps)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Plants develop into dense, multi-stemmed bushy clumps. Stems become somewhat woody at base. Long terminal flower spikes begin forming at branch tips with tightly closed greenish-purple flower buds.",
+        "key_features": [
+          "Dense, bushy multi-stemmed clump shading surrounding wetland plants",
+          "Leaves pairs alternate at 90-degree angles along square stem",
+          "Developing flower spikes with hundreds of bead-like buds",
+          "Crowds out native broadleaf cattail and pickerelweed"
+        ],
+        "habitat_location": "Wetland margins, roadside swales, lake edges.",
+        "safe_management": "Biological control using Galerucella leaf-eating beetles has proven highly successful in Massachusetts wetlands.",
+        "image_url": "/static/stages/lythrum_salicaria_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering Magenta Spikes & Seeds",
+        "months_label": "July – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Spikes 1 to 2 feet long; plants up to 8 ft",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Dense, dazzling upright spikes covered in hundreds of vivid reddish-purple or magenta flowers. Each flower has 5 to 7 crinkled petals and a yellow center. Each spike produces up to 1,000 seed pods, yielding up to 2.7 million seeds per plant.",
+        "key_features": [
+          "Vibrant reddish-purple/magenta flowers with 5-7 wrinkled petals",
+          "Tall dramatic flower spikes visible from hundreds of yards away",
+          "Prolific seed production: up to 2-3 million seeds per plant",
+          "Seeds spread rapidly down waterways during fall rains"
+        ],
+        "habitat_location": "Dominates open sunny wetlands, swamps, lake shoals.",
+        "safe_management": "Cut and bag flower heads before seeds mature to prevent seed dispersal; dispose in landfill, do NOT compost.",
+        "image_url": "/static/stages/lythrum_salicaria_stage4.jpg"
+      }
+    ]
+  },
+  "Trapa natans": {
+    "scientific_name": "Trapa natans",
+    "common_name": "Water chestnut",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Annual Floating Aquatic Plant (Sharp Spiny Nutlet)",
+    "overview": "Annual rooted aquatic plant forming dense floating mats on lakes and quiet rivers. Chokes open water, blocks sunlight, depletes dissolved oxygen, and produces razor-sharp four-spined seed pods that puncture footwear.",
+    "seasonal_schedule": {
+      "early_season": "May to June — Spiny nutlets on lakebed germinate, sending cords of stems toward the surface.",
+      "peak_season": "July to August — Expanding geometric floating rosettes blanket water surfaces; small white flowers open.",
+      "dormant_season": "November to April — Hardened black 4-spined nutlets lie dormant in lakebed mud for up to 12 years.",
+      "timeline_summary": "Dormant Nutlets: Nov–Apr | Submerged Sprouting: May–Jun | Floating Rosettes: Jun–Aug | Nutlet Drop: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Spiny Nutlet (Overwintering Seed)",
+        "months_label": "November – April",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "size": "1 to 1.5 inches wide",
+        "badge_color": "#64748b",
+        "visual_appearance": "Hard, woody, blackish seed pod with four sharp, barbed, horn-like spines (often called 'devil's heads'). Spines easily pierce water shoes, rubber boat hulls, and dog paws. Can remain viable in lakebed mud for over 10-12 years.",
+        "key_features": [
+          "Extremely sharp, 4-horned barbed black woody nutlet",
+          "Hazardous to swimmers, boaters, and shorebirds",
+          "Rests dormant in lake muck over winter",
+          "Floats when dried or attaches to boat trailers and watercraft"
+        ],
+        "habitat_location": "Lake sediment and washed up along shorelines of Lake Quinsigamond and regional ponds.",
+        "safe_management": "Wear thick-soled shoes on shoreline. Collect washed-up spiny pods and dispose in trash.",
+        "image_url": "/static/stages/trapa_natans_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Submerged Stem Elongation",
+        "months_label": "May – June",
+        "months_active": [
+          5,
+          6
+        ],
+        "size": "Stems 3 to 15 feet long",
+        "badge_color": "#10b981",
+        "visual_appearance": "Cord-like, flexible underwater stems grow upward from the rooted nutlet toward the surface. Stems bear delicate, feather-like, submerged leaves along the stem and fibrous roots anchoring into muddy sediment.",
+        "key_features": [
+          "Long cord-like flexible stems anchored into lakebed mud",
+          "Feathery, whorled underwater leaves along the stem length",
+          "Grows rapidly toward the sunny water surface in shallow water (under 12 ft)",
+          "Early season target for lake weed harvesters"
+        ],
+        "habitat_location": "Submerged in 2 to 12 feet of quiet water in bays, coves, and sluggish rivers.",
+        "safe_management": "Clean, drain, and dry boats and trailers to prevent transporting submerged fragments.",
+        "image_url": "/static/stages/trapa_natans_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Floating Rosette & White Flower",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Rosettes 8 to 18 inches across",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Crowded, triangular to diamond-shaped fan-like leaves with sharply toothed edges arranged in exquisite circular geometric rosettes floating on the surface. Leaf petioles have spongy swollen air bladders providing buoyancy. Tiny 4-petaled white flowers bloom in center.",
+        "key_features": [
+          "Geometric circular floating rosette with toothed fan-shaped leaves",
+          "Spongy swollen leaf stems filled with air for flotation",
+          "Small 4-petaled white flowers blooming in center of rosette",
+          "Forms continuous impenetrable green blankets blocking light and oxygen"
+        ],
+        "habitat_location": "Floating on surface of Lake Quinsigamond coves, ponds, and slow rivers.",
+        "safe_management": "Participate in organized volunteer community hand-pulling paddles in early July before nutlets mature.",
+        "image_url": "/static/stages/trapa_natans_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Seed Maturation & Nutlet Drop",
+        "months_label": "August – October",
+        "months_active": [
+          8,
+          9,
+          10
+        ],
+        "size": "10-20 nutlets per rosette",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Each floating rosette produces 10 to 20 hard, green, spiny nutlets beneath the floating leaves. By late August and September, the nutlets ripen to dark woody brown and detach, dropping straight to the lake floor to seed next year's crop.",
+        "key_features": [
+          "Hardening spiny green nutlets developing under floating leaves",
+          "Nutlets drop to the lake bottom when ripe (late August to frost)",
+          "Plant rosettes die and decay after first hard frost, causing foul odor",
+          "Decomposing biomass causes seasonal localized fish kills from oxygen depletion"
+        ],
+        "habitat_location": "Hanging beneath floating rosettes just before falling into lakebed sediment.",
+        "safe_management": "Hand-pulling MUST be completed before seed drop (by late July / early August) to successfully reduce the seed bank.",
+        "image_url": "/static/stages/trapa_natans_stage4.jpg"
+      }
+    ]
+  },
+  "Amynthas spp.": {
+    "scientific_name": "Amynthas spp.",
+    "common_name": "Asian jumping worms",
+    "type": "Earthworm group",
+    "lifecycle_type": "Annual Annelid Parthenogenetic Cycle (Overwintering Cocoons)",
+    "overview": "Invasive earthworms (Amynthas agrestis, A. tokioensis) that devour the organic forest duff layer, converting fertile soil into loose, eroded, gravel-like 'coffee grounds' that starve native wildflowers and tree seedlings.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Tiny microscopic cocoons hatch in upper soil as ground warms above 50°F.",
+      "peak_season": "July to October — Large adults thrash violently when touched; soil turns to bare coffee grounds.",
+      "dormant_season": "November to April — Adults die with the first hard frost; hardened cocoons survive winter freezes.",
+      "timeline_summary": "Cocoons: Nov–Apr | Hatchlings: May–Jun | Thrashing Adults: Jul–Oct | Soil Degradation: Aug–Nov"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Cocoon (Overwintering Capsule)",
+        "months_label": "November – April",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "size": "1 to 2 mm (mustard seed size)",
+        "badge_color": "#64748b",
+        "visual_appearance": "Tiny, spherical, golden to dark brown or amber capsules resembling small mustard seeds or round dirt granules. Extremely resilient: resistant to deep winter freezing, desiccation, and chemical treatments.",
+        "key_features": [
+          "Tiny 1-2 mm round brown spherical capsules resembling mustard seeds",
+          "Easily hidden in bagged mulch, potting soil, potted nursery plants, and boot treads",
+          "Survives severe New England sub-zero winter temperatures",
+          "Hatches when topsoil warms above 50°F (10°C) in late spring"
+        ],
+        "habitat_location": "Top 1-2 inches of soil, leaf litter, compost piles, potted plant root balls.",
+        "safe_management": "Inspect nursery plants; rinse bare roots before transplanting. Do not share soil or compost from infested properties.",
+        "image_url": "/static/stages/amynthas_agrestis_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Juvenile Hatchling",
+        "months_label": "May – June",
+        "months_active": [
+          5,
+          6
+        ],
+        "size": "1/2 to 2 inches (10 – 50 mm)",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, pale, translucent to brownish active young worm. Resides strictly in the uppermost organic layer (not deep soil). Extremely fast-moving; exhibits snake-like writhing and sudden jumping leaps when agitated.",
+        "key_features": [
+          "Translucent brownish active worm in the leaf litter surface",
+          "Already displays characteristic rapid serpentine thrashing behavior",
+          "Lacks a clitellum (reproductive collar band)",
+          "Rapid voracious appetite consuming fungal mycelium and decomposing leaves"
+        ],
+        "habitat_location": "Directly under moist leaf litter, mulch beds, garden compost.",
+        "safe_management": "Perform a mustard pour test (1/3 cup ground yellow mustard in 1 gallon water) to drive worms to the surface for identification.",
+        "image_url": "/static/stages/amynthas_agrestis_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Adult Thrashing Worm",
+        "months_label": "July – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "1.5 to 8 inches (40 – 200 mm)",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Sleek, firm, glossy, iridescent metallic bronze or slate-gray skin. Features a distinctive smooth, flat, cloudy milky-white or pale gray collar (clitellum) that completely circles the body flush (segments 14–16), unlike native worms whose clitellum is raised and pinkish-red.",
+        "key_features": [
+          "Smooth, milky-white or pale clitellum that completely circles body flush (not raised)",
+          "Violent, snake-like serpentine thrashing and leaping when uncovered",
+          "Can cast off its tail segments as an escape defense (autotomy)",
+          "Parthenogenetic: every individual can produce fertile cocoons without mating"
+        ],
+        "habitat_location": "Top 1 to 2 inches of garden beds, forest leaf litter, mulch layers.",
+        "safe_management": "Collect by hand, place in a plastic bag in the hot sun to solarize, or dispose in trash. Never use as fishing bait.",
+        "image_url": "/static/stages/amynthas_agrestis_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Cocoon Deposition & Soil Degradation",
+        "months_label": "August – November",
+        "months_active": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "size": "Worms die at frost; leaves 'coffee ground' soil",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Before dying in the first autumn frost, adults deposit hundreds of cocoons. Infested soil is completely stripped of natural leaf litter and replaced with distinctive loose, granular, crumbly soil resembling spent coffee grounds or taco meat.",
+        "key_features": [
+          "Soil transformed into coarse, loose granular 'coffee ground' castings",
+          "Complete disappearance of protective natural leaf litter mulch",
+          "Exposes tree roots, causes soil erosion, and starves understory wildflowers",
+          "Adults die off with first freezing night, leaving invisible cocoons behind"
+        ],
+        "habitat_location": "Eroded bare soil beneath maple and oak canopies, disturbed garden borders.",
+        "safe_management": "Apply thick natural arborists wood chips or biochar. Avoid moving leaf piles or uncertified compost.",
+        "image_url": "/static/stages/amynthas_agrestis_stage4.jpg"
+      }
+    ]
+  },
+  "Celastrus orbiculatus": {
+    "scientific_name": "Celastrus orbiculatus",
+    "common_name": "Oriental bittersweet",
+    "type": "Vine",
+    "lifecycle_type": "Invasive Vine Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/celastrus_orbiculatus_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/celastrus_orbiculatus_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/celastrus_orbiculatus_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/celastrus_orbiculatus_stage4.jpg"
+      }
+    ]
+  },
+  "Berberis thunbergii": {
+    "scientific_name": "Berberis thunbergii",
+    "common_name": "Japanese barberry",
+    "type": "Shrub",
+    "lifecycle_type": "Invasive Shrub Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/berberis_thunbergii_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/berberis_thunbergii_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/berberis_thunbergii_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/berberis_thunbergii_stage4.jpg"
+      }
+    ]
+  },
+  "Phragmites australis": {
+    "scientific_name": "Phragmites australis",
+    "common_name": "Invasive common reed",
+    "type": "Wetland grass",
+    "lifecycle_type": "Invasive Wetland grass Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/phragmites_australis_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/phragmites_australis_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/phragmites_australis_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/phragmites_australis_stage4.jpg"
+      }
+    ]
+  },
+  "Alliaria petiolata": {
+    "scientific_name": "Alliaria petiolata",
+    "common_name": "Garlic mustard",
+    "type": "Plant",
+    "lifecycle_type": "Invasive Plant Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/alliaria_petiolata_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/alliaria_petiolata_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/alliaria_petiolata_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/alliaria_petiolata_stage4.jpg"
+      }
+    ]
+  },
+  "Rosa multiflora": {
+    "scientific_name": "Rosa multiflora",
+    "common_name": "Multiflora rose",
+    "type": "Shrub",
+    "lifecycle_type": "Invasive Shrub Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/rosa_multiflora_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/rosa_multiflora_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/rosa_multiflora_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/rosa_multiflora_stage4.jpg"
+      }
+    ]
+  },
+  "Elaeagnus umbellata": {
+    "scientific_name": "Elaeagnus umbellata",
+    "common_name": "Autumn olive",
+    "type": "Shrub",
+    "lifecycle_type": "Invasive Shrub Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/elaeagnus_umbellata_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/elaeagnus_umbellata_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/elaeagnus_umbellata_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/elaeagnus_umbellata_stage4.jpg"
+      }
+    ]
+  },
+  "Lonicera morrowii": {
+    "scientific_name": "Lonicera morrowii",
+    "common_name": "Morrow's honeysuckle",
+    "type": "Shrub",
+    "lifecycle_type": "Invasive Shrub Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/lonicera_morrowii_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/lonicera_morrowii_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/lonicera_morrowii_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/lonicera_morrowii_stage4.jpg"
+      }
+    ]
+  },
+  "Frangula alnus": {
+    "scientific_name": "Frangula alnus",
+    "common_name": "Glossy buckthorn",
+    "type": "Shrub/tree",
+    "lifecycle_type": "Invasive Shrub/tree Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/frangula_alnus_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/frangula_alnus_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/frangula_alnus_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/frangula_alnus_stage4.jpg"
+      }
+    ]
+  },
+  "Aegopodium podagraria": {
+    "scientific_name": "Aegopodium podagraria",
+    "common_name": "Goutweed / bishop’s weed",
+    "type": "Groundcover",
+    "lifecycle_type": "Invasive Groundcover Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/aegopodium_podagraria_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/aegopodium_podagraria_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/aegopodium_podagraria_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/aegopodium_podagraria_stage4.jpg"
+      }
+    ]
+  },
+  "Iris pseudacorus": {
+    "scientific_name": "Iris pseudacorus",
+    "common_name": "Yellow iris",
+    "type": "Wetland plant",
+    "lifecycle_type": "Invasive Wetland plant Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/iris_pseudacorus_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/iris_pseudacorus_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/iris_pseudacorus_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/iris_pseudacorus_stage4.jpg"
+      }
+    ]
+  },
+  "Pyrus calleryana": {
+    "scientific_name": "Pyrus calleryana",
+    "common_name": "Callery pear",
+    "type": "Tree",
+    "lifecycle_type": "Invasive Tree Perennial",
+    "overview": "Invasive woody or herbaceous perennial plant in Massachusetts. Sprouts earlier than native flora, rapidly claims canopy and soil resources, and produces abundant seeds dispersed by birds and waterways.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Early spring leaf-out or bud break ahead of native competitors.",
+      "peak_season": "June to August — Rapid vegetative expansion, flowering, and crowding of native understory.",
+      "dormant_season": "November to March — Overwinters as dormant roots, woody canes, or persistent berry clusters.",
+      "timeline_summary": "Dormant Seeds/Canes: Nov–Mar | Early Leaf-Out: Apr–May | Rapid Growth: Jun–Jul | Fruiting: Aug–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Dormant Seed / Overwintering Woody Stems",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "Dormant roots / seed clusters",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters as dormant root crowns, woody canes, or persistent seed clusters. Extremely cold-hardy, storing starches to fuel rapid spring emergence ahead of native Massachusetts competitors.",
+        "key_features": [
+          "Cold-hardy dormant root system resists deep New England ground freezes",
+          "Persistent seed pods or dried berries cling to stems through winter storms",
+          "Resilient bark or dormant buds ready to burst in early spring warming",
+          "Roots exude biochemical compounds that persist in the soil bank"
+        ],
+        "habitat_location": "Forest understory, field borders, roadsides, disturbed soils.",
+        "safe_management": "Identify dormant branch architecture and map coordinates for early spring removal.",
+        "image_url": "/static/stages/pyrus_calleryana_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Early Spring Bud Break & Seedling",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Seedlings 2-12 inches; buds bursting",
+        "badge_color": "#10b981",
+        "visual_appearance": "Leaves out 2 to 3 weeks earlier than native New England flora. Young seedlings burst with tender bright green foliage, intercepting sunlight before native wildflowers and tree saplings can awaken.",
+        "key_features": [
+          "Distinctive early leaf emergence outcompeting native vernal flora",
+          "Rapid root establishment forming dense competitive mats",
+          "Easily recognized by leaf shape, venation, and distinct stem color",
+          "Optimal window for hand-pulling young seedlings while soil is damp"
+        ],
+        "habitat_location": "Shaded forest floor, forest openings, wetland edges.",
+        "safe_management": "Hand-pull seedlings while soil is moist, taking care to extract the entire root system.",
+        "image_url": "/static/stages/pyrus_calleryana_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Peak Vegetative Growth & Canopy Crowding",
+        "months_label": "June – July",
+        "months_active": [
+          6,
+          7
+        ],
+        "size": "Mature seasonal height / sprawling spread",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Vigorous vertical and sprawling expansion. Forms impenetrable thickets, vines, or colonies that cast dense shade, physically crowding out and suppressing native species.",
+        "key_features": [
+          "Rapid biomass accumulation with dense overlapping foliage",
+          "Sprawling stems, thorns, or climbing tendrils grasping native trees",
+          "Excludes sunlight from the forest floor, halting native regeneration",
+          "High tolerance for drought, poor soil, and summer heat"
+        ],
+        "habitat_location": "Woodland edges, roadsides, conservation parcels throughout Shrewsbury.",
+        "safe_management": "Cut back stems to prevent flowering; plan coordinated mechanical or targeted herbicide treatment.",
+        "image_url": "/static/stages/pyrus_calleryana_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Flowering, Fruiting & Seed Dispersal",
+        "months_label": "June – October",
+        "months_active": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "Abundant blossoms and seed clusters",
+        "badge_color": "#ef4444",
+        "visual_appearance": "Produces profuse flowers followed by massive crops of berries, winged seeds, or pods. Fruit is eagerly eaten by birds and mammals, dispersing seeds miles across regional watersheds.",
+        "key_features": [
+          "Heavy flowering followed by prolific berry or seed production",
+          "Brightly colored fruit attracts birds, facilitating long-distance invasion",
+          "High seed germination rate replenishes persistent soil seed bank",
+          "Foliage retains green color well into late autumn frost"
+        ],
+        "habitat_location": "Hedgerows, riparian buffers, park trails, garden borders.",
+        "safe_management": "Clip and bag all seed clusters before dispersal. Dispose of seed heads in municipal trash, never compost.",
+        "image_url": "/static/stages/pyrus_calleryana_stage4.jpg"
+      }
+    ]
+  },
+  "Myriophyllum spicatum": {
+    "scientific_name": "Myriophyllum spicatum",
+    "common_name": "Eurasian watermilfoil",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/myriophyllum_spicatum_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/myriophyllum_spicatum_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/myriophyllum_spicatum_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/myriophyllum_spicatum_stage4.jpg"
+      }
+    ]
+  },
+  "Myriophyllum heterophyllum": {
+    "scientific_name": "Myriophyllum heterophyllum",
+    "common_name": "Variable-leaf milfoil",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/myriophyllum_heterophyllum_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/myriophyllum_heterophyllum_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/myriophyllum_heterophyllum_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/myriophyllum_heterophyllum_stage4.jpg"
+      }
+    ]
+  },
+  "Cabomba caroliniana": {
+    "scientific_name": "Cabomba caroliniana",
+    "common_name": "Fanwort",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/cabomba_caroliniana_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/cabomba_caroliniana_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/cabomba_caroliniana_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/cabomba_caroliniana_stage4.jpg"
+      }
+    ]
+  },
+  "Najas minor": {
+    "scientific_name": "Najas minor",
+    "common_name": "Brittle naiad",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/najas_minor_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/najas_minor_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/najas_minor_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/najas_minor_stage4.jpg"
+      }
+    ]
+  },
+  "Potamogeton crispus": {
+    "scientific_name": "Potamogeton crispus",
+    "common_name": "Curly-leaf pondweed",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/potamogeton_crispus_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/potamogeton_crispus_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/potamogeton_crispus_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/potamogeton_crispus_stage4.jpg"
+      }
+    ]
+  },
+  "Nelumbo nucifera": {
+    "scientific_name": "Nelumbo nucifera",
+    "common_name": "Sacred lotus",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/nelumbo_nucifera_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/nelumbo_nucifera_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/nelumbo_nucifera_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/nelumbo_nucifera_stage4.jpg"
+      }
+    ]
+  },
+  "Hydrilla verticillata": {
+    "scientific_name": "Hydrilla verticillata",
+    "common_name": "Hydrilla",
+    "type": "Aquatic plant",
+    "lifecycle_type": "Perennial Aquatic / Benthic Organism",
+    "overview": "Invasive aquatic organism in Massachusetts waterways. Spreads through vegetative fragmentation, winter turions, or waterborne dispersal, forming dense stands that crowd out native aquatic flora.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Turions & Root Fragments",
+        "months_label": "November – March",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "size": "1 to 2 cm dormant buds",
+        "badge_color": "#64748b",
+        "visual_appearance": "Overwinters on the chilly lake bottom as specialized dark, hardened winter buds (turions), submerged rhizomes, or dormant root fragments buried in cold muck.",
+        "key_features": [
+          "Hardened vegetative buds (turions) resting on lakebed sediment",
+          "Survives complete winter ice cover on Lake Quinsigamond",
+          "Tiny stem fragments retain viability under cold water",
+          "Resumes rapid vertical growth as water warms past 50°F"
+        ],
+        "habitat_location": "Lake sediment, sheltered coves, quiet bays.",
+        "safe_management": "Avoid disturbing sediment in winter. Inspect and clean boat anchors before trailering.",
+        "image_url": "/static/stages/hydrilla_verticillata_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Submerged Sprouting",
+        "months_label": "April – May",
+        "months_active": [
+          4,
+          5
+        ],
+        "size": "Stems growing 1 to 5 feet",
+        "badge_color": "#10b981",
+        "visual_appearance": "Slender, branched stems sprout upward from turions toward the sunlit water surface. Delicate whorls of feathery submerged foliage absorb dissolved lake nutrients.",
+        "key_features": [
+          "Rapid vertical ascent through water column toward light",
+          "Feathery submerged leaves optimized for low light levels",
+          "Forms dense subsurface canopies before native plants sprout",
+          "Readily fragments if struck by boat propellers"
+        ],
+        "habitat_location": "Water depths between 3 and 15 feet in bays and shallows.",
+        "safe_management": "Navigate watercraft slowly through shallow bays to prevent propeller fragmentation.",
+        "image_url": "/static/stages/hydrilla_verticillata_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Dense Surface Canopy & Matting",
+        "months_label": "June – August",
+        "months_active": [
+          6,
+          7,
+          8
+        ],
+        "size": "Mats up to 10-15 feet thick",
+        "badge_color": "#f59e0b",
+        "visual_appearance": "Stems reach water surface and branch profusely, creating thick, tangled, impenetrable green mats. Blocks light penetration, impedes kayaking and swimming, and traps boat rudders.",
+        "key_features": [
+          "Massive surface blankets choking native pondweeds and eelgrass",
+          "Severely restricts recreational boating, swimming, and fishing",
+          "Deoxygenates lower water layers, impacting sport fish survival",
+          "Stem fragments root spontaneously within days of detachment"
+        ],
+        "habitat_location": "Lake Quinsigamond surface water, coves, and boat ramps.",
+        "safe_management": "Clean, Drain, and Dry all watercraft, bilges, and fishing gear at boat access ramps.",
+        "image_url": "/static/stages/hydrilla_verticillata_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Turion Formation & Autumn Dieback",
+        "months_label": "September – October",
+        "months_active": [
+          9,
+          10
+        ],
+        "size": "Hundreds of turions per stem",
+        "badge_color": "#ef4444",
+        "visual_appearance": "As water cools, plants produce hundreds of dark, compact, starch-rich winter buds along stems. Aboveground vegetation collapses, decaying and dropping turions to seed next year's crop.",
+        "key_features": [
+          "Produces hundreds of dense, starch-packed overwintering turions",
+          "Decomposing plant mass consumes dissolved oxygen in late autumn",
+          "Turions sink to benthic floor, establishing the next generation",
+          "Wave action carries fragments along shorelines"
+        ],
+        "habitat_location": "Benthic zone and shoreline wash-up zones.",
+        "safe_management": "Report extensive patches to the Lake Quinsigamond Commission for permitted harvesting or treatment.",
+        "image_url": "/static/stages/hydrilla_verticillata_stage4.jpg"
+      }
+    ]
+  },
+  "Litylenchus crenatae mccannii": {
+    "scientific_name": "Litylenchus crenatae mccannii",
+    "common_name": "Beech leaf disease nematode",
+    "type": "Nematode",
+    "lifecycle_type": "Foliar Nematode Lifecycle",
+    "overview": "Microscopic foliar nematode that invades American and European beech buds and leaves, causing distinctive dark interveinal banding, leaf curling, leathery texture, and eventual tree mortality.",
+    "seasonal_schedule": {
+      "early_season": "May to June — Overwintered eggs or pupae mature; young larvae/nymphs begin feeding on host tissues.",
+      "peak_season": "July to September — Active adult flight, feeding, mating, and symptom development on host canopy.",
+      "dormant_season": "November to April — Overwinters inside wood galleries, leaf scars, or protective waxy coatings.",
+      "timeline_summary": "Dormant Stage: Nov–Apr | Spring Emergence: May–Jun | Peak Feeding & Flight: Jul–Aug | Egg Laying: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Overwintering Nematodes & Eggs in Buds",
+        "months_label": "November – April",
+        "months_active": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "size": "0.5 to 1.0 mm (Microscopic)",
+        "badge_color": "#64748b",
+        "visual_appearance": "Thousands of microscopic thread-like worms dormant inside beech winter bud scales, protected from sub-zero temperatures, awaiting spring bud break.",
+        "key_features": [
+          "Dormant juveniles and eggs nestled deep in beech bud scales",
+          "Protected from winter cold and desiccating winds",
+          "Buds may appear slightly swollen or loose",
+          "Undetectable to naked eye without microscope"
+        ],
+        "habitat_location": "Winter terminal and lateral buds of American beech (Fagus grandifolia) and European beech.",
+        "safe_management": "Inspect beech buds during winter pruning; avoid transporting beech firewood or nursery stock from infested regions.",
+        "image_url": "/static/stages/litylenchus_crenatae_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Spring Interveinal Leaf Feeding",
+        "months_label": "May – June",
+        "months_active": [
+          5,
+          6
+        ],
+        "size": "Microscopic (Leaf bands 2-5 cm)",
+        "badge_color": "#16a34a",
+        "visual_appearance": "As beech leaves unfold in spring, nematodes feed on mesophyll cells between lateral veins, causing dark green to black banded stripes clearly visible looking up into the canopy.",
+        "key_features": [
+          "High contrast dark green banding strictly delimited by lateral veins",
+          "Leaves feel leathery and slightly crinkled",
+          "Diagnostic when backlit against sunlight",
+          "Highest damage in sapling and understory beech foliage"
+        ],
+        "habitat_location": "Expanding beech leaves in forest understory and lower canopy.",
+        "safe_management": "Flag infested beech trees and submit photos to Massachusetts DCR Forest Health Beech Leaf Disease Monitoring Program.",
+        "image_url": "/static/stages/litylenchus_crenatae_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Summer Foliar Thickening & Leathery Crinkling",
+        "months_label": "June – September",
+        "months_active": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "size": "Full leaf scale",
+        "badge_color": "#ea580c",
+        "visual_appearance": "Foliage becomes heavily deformed, thickened, curled, and leathery with yellow chlorotic or necrotic brown patches; nematode numbers peak in the millions per tree.",
+        "key_features": [
+          "Heavily puckered, leathery, and cupped leaves",
+          "Bands darken and become necrotic brown",
+          "Canopy thinning and reduced photosynthetic capacity",
+          "Nematodes reproduce rapidly across multiple generations"
+        ],
+        "habitat_location": "Beech leaves throughout mid and upper forest canopy.",
+        "safe_management": "Apply phosphite or systemic nematicidal treatments under licensed arborist consultation for specimen trees; prevent spreading infested leaf litter.",
+        "image_url": "/static/stages/litylenchus_crenatae_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Late-Season Bud Migration & Defoliation",
+        "months_label": "August – October",
+        "months_active": [
+          8,
+          9,
+          10
+        ],
+        "size": "Tree scale defoliation",
+        "badge_color": "#dc2626",
+        "visual_appearance": "Severely damaged leaves drop prematurely; thousands of adult nematodes migrate through moisture films and along twigs into newly formed overwintering buds.",
+        "key_features": [
+          "Premature leaf drop leaving bare beech branches by late summer",
+          "Nematodes actively enter next year's bud scales in damp weather",
+          "Repeated defoliation leads to branch dieback and tree mortality in 2-7 years",
+          "Spreads via rain splash, birds, and canopy mites"
+        ],
+        "habitat_location": "Twigs, newly formed overwintering buds, and fallen beech leaf litter.",
+        "safe_management": "Sanitize pruning tools between trees; burn or deep-bury fallen beech leaves from infested ornamental trees; report forest spread to Mass DCR.",
+        "image_url": "/static/stages/litylenchus_crenatae_stage4.jpg"
+      }
+    ]
+  },
+  "Corbicula fluminea": {
+    "scientific_name": "Corbicula fluminea",
+    "common_name": "Asian clam",
+    "type": "Aquatic animal",
+    "lifecycle_type": "Freshwater Bivalve Lifecycle",
+    "overview": "Hermaphroditic, highly prolific freshwater clam producing thousands of microscopic larvae that rapidly colonize lakebeds, outcompeting native unionid mussels and clogging intake pipes.",
+    "seasonal_schedule": {
+      "early_season": "April to May — Overwintering buds and turions sprout upward through the water column.",
+      "peak_season": "June to August — Forms dense surface and subsurface mats, interfering with recreation and fish habitat.",
+      "dormant_season": "November to March — Plant canopy collapses; starch-rich turions and roots rest on the benthic bed.",
+      "timeline_summary": "Benthic Dormancy: Nov–Mar | Spring Ascent: Apr–May | Surface Matting: Jun–Aug | Turion Drop: Sep–Oct"
+    },
+    "stages": [
+      {
+        "stage_num": 1,
+        "name": "Pediveliger Larvae & Microscopic Spat",
+        "months_label": "May – July",
+        "months_active": [
+          5,
+          6,
+          7
+        ],
+        "size": "0.2 to 1 mm",
+        "badge_color": "#64748b",
+        "visual_appearance": "Microscopic, translucent bivalve larvae incubated within the adult gills before being discharged into the water column as swimming pediveligers with a developing foot.",
+        "key_features": [
+          "Incubated in parent inner demibranchs",
+          "Translucent D-shaped shell",
+          "Ciliated velum and muscular crawling foot",
+          "Drifts with currents to colonize new gravel/sand substrates"
+        ],
+        "habitat_location": "Open water column drifting over sandy/gravelly bottoms of Lake Quinsigamond and tributaries.",
+        "safe_management": "Clean, drain, and dry all watercraft, bilges, livewells, and trailers before moving between water bodies.",
+        "image_url": "/static/stages/corbicula_fluminea_stage1.jpg"
+      },
+      {
+        "stage_num": 2,
+        "name": "Benthic Juvenile Clam",
+        "months_label": "June – September",
+        "months_active": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "size": "2 to 10 mm",
+        "badge_color": "#16a34a",
+        "visual_appearance": "Fragile, pale yellow to light olive miniature clams with fine concentric ridges, rapidly anchoring into sandy substrate with a strong muscular foot.",
+        "key_features": [
+          "Pale yellow-tan shell with distinct elevated concentric rings",
+          "Active burrowing in upper 2-5 cm of sediment",
+          "High filtration rate relative to size",
+          "Extremely dense aggregations forming beds"
+        ],
+        "habitat_location": "Shallow littoral zones with oxygenated coarse sand and gravel substrates.",
+        "safe_management": "Benthic barriers or targeted hand-suction harvesting in high-value recreational and intake areas.",
+        "image_url": "/static/stages/corbicula_fluminea_stage2.jpg"
+      },
+      {
+        "stage_num": 3,
+        "name": "Sub-Adult Filter Feeder",
+        "months_label": "April – October",
+        "months_active": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "size": "10 to 25 mm",
+        "badge_color": "#ea580c",
+        "visual_appearance": "Thickening shell turning olive-brown with bold concentric rings; inside shell shows pale purple to white nacre; constantly siphoning phytoplankton.",
+        "key_features": [
+          "Triangular-ovate thick shell with sharp elevated ridges",
+          "Prominent serrated lateral teeth along hinge",
+          "Violet to creamy white internal shell lining",
+          "Depletes planktonic food needed by native mussels"
+        ],
+        "habitat_location": "Silty sand and gravel beds from 0.5 to 10 meters depth.",
+        "safe_management": "Maintain boat wash stations and decontaminate gear with hot water (>140°F) for at least 5 minutes.",
+        "image_url": "/static/stages/corbicula_fluminea_stage3.jpg"
+      },
+      {
+        "stage_num": 4,
+        "name": "Sexually Mature Adult Bivalve",
+        "months_label": "Year-Round (Active Spring – Fall)",
+        "months_active": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "size": "25 to 50 mm (1 to 2 inches)",
+        "badge_color": "#dc2626",
+        "visual_appearance": "Heavy, rounded-triangular clam with lustrous dark brown or yellowish-green periostracum and elevated ridges; capable of self-fertilization releasing up to 70,000 juveniles per year.",
+        "key_features": [
+          "Robust heavy shell with deep concentric concentric sulcations",
+          "Serrated cardinal and lateral hinge teeth",
+          "Self-fertilizing hermaphrodite releasing tens of thousands of spat",
+          "Massive biofouling clusters in water pipelines and shores"
+        ],
+        "habitat_location": "Beds across freshwater lakes, rivers, and water intake structures.",
+        "safe_management": "Physical removal of shell accumulations, pipeline chlorination/thermal flush under permit, report new lake infestations to MassCEC / DCR Lakes & Ponds.",
+        "image_url": "/static/stages/corbicula_fluminea_stage4.jpg"
+      }
+    ]
+  }
+}
